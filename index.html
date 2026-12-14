@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#efe8da">
+  <title>Proyecto_IN_SP500 · El viaje de un dato</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="deck-progress" aria-hidden="true"><span id="progress"></span></div>
+  <header class="topbar">
+    <a class="brand" href="#1/1" aria-label="Volver al inicio">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>S&amp;P <b>Cloud Lab</b></span>
+    </a>
+    <div class="mode-switch" aria-label="Herramientas de la presentación">
+      <button class="active" type="button">▣ Presentación</button>
+      <button id="branches" type="button">⑂ Ramas</button>
+    </div>
+    <div class="tools">
+      <button id="fullscreen" type="button" aria-label="Pantalla completa">⛶</button>
+    </div>
+  </header>
+  <div class="shell">
+    <aside class="course-sidebar">
+      <div class="sidebar-title"><span>PROYECTO</span><strong>14 escenas</strong></div>
+      <nav id="nav" aria-label="Diapositivas"></nav>
+    </aside>
+    <main class="lesson">
+      <section class="lesson-head">
+        <div class="lesson-copy">
+          <div class="breadcrumb"><span id="section-number">01</span><span id="category"></span><span>/</span><span id="speaker"></span></div>
+          <h1 id="title"></h1>
+          <p id="deck-subtitle"></p>
+        </div>
+        <div class="lesson-meta">
+          <span id="duration-badge">20 s</span><span>3 pasos</span><span id="number">01 / 14</span>
+        </div>
+      </section>
+      <section class="hud" id="hud" aria-label="Indicadores de la escena"></section>
+      <section class="stage-frame">
+        <div class="scene" id="scene" aria-label="Diagrama animado de la diapositiva"></div>
+        <div class="stage-focus"><span>EN QUÉ FIJARSE</span><strong id="stage-focus"></strong></div>
+        <div class="stage-actions">
+          <button id="replay" type="button" aria-label="Repetir animación">↻ Repetir</button>
+          <button id="pause" type="button" aria-label="Pausar animación">Ⅱ Pausa</button>
+        </div>
+        <div class="stage-legend" id="legend" aria-label="Leyenda"></div>
+        <a id="github-cta" class="github-cta" href="https://github.com/Proyectos-UE/Proyecto_IN_SP500/tree/5b39324b095b7ec23bd51ba6b55c62a702129bfc" target="_blank" rel="noopener">Abrir Proyecto_IN_SP500 en GitHub <span aria-hidden="true">↗</span></a>
+      </section>
+      <section class="timeline-card">
+        <div class="timeline-head"><strong id="timeline-title">PARTE 1</strong><span id="timeline-count"></span></div>
+        <div class="timeline" id="timeline" aria-label="Escenas de esta parte"></div>
+      </section>
+      <div id="takeaways" hidden></div><div id="steps" hidden></div><span id="duration" hidden></span>
+    </main>
+    <aside class="guide">
+      <section class="guide-card">
+        <div class="guide-kicker"><span id="guide-step">PASO 1 / 3</span><b id="guide-label">CONTEXTO</b></div>
+        <h2 id="guide-title"></h2>
+        <p id="guide-copy"></p>
+        <div class="guide-explain"><span>POR QUÉ IMPORTA</span><p id="guide-explain"></p></div>
+        <div class="key-idea"><span>IDEA CLAVE</span><p id="key-idea"></p></div>
+        <div class="guide-actions"><button id="prev" type="button">← Atrás</button><button id="next" type="button">Siguiente →</button></div>
+        <div class="shortcuts"><kbd>←</kbd><kbd>→</kbd> paso <span>·</span> <kbd>R</kbd> repetir <span>·</span> <kbd>F</kbd> pantalla</div>
+      </section>
+    </aside>
+    <aside id="notes" hidden>
+      <div class="notes-head"><span>VISTA DEL PONENTE</span><strong id="notes-title"></strong></div>
+      <p id="script"></p>
+      <details><summary>Rama, fuente y criterio visual</summary><p id="branch"></p><p id="visual"></p></details>
+      <div class="timer"><span id="clock">00:00</span><button id="timer-toggle">Iniciar ensayo</button><button id="timer-reset">Reiniciar</button></div>
+      <small>Proyecta la ventana principal. Esta ventana contiene el guion y la defensa.</small>
+    </aside>
+  </div>
+  <dialog id="modal"><div class="modal-head"><h2 id="modal-title"></h2><button id="close" type="button" aria-label="Cerrar">×</button></div><div id="modal-body"></div></dialog>
+</body>
+</html>
